@@ -1,0 +1,31 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Sans Madathil Solar
+Products
+Services
+Why Us
+shopping_cart
+Get Quote
+Your Selection
+Vyttila, Kochi Branch
+[0] (990,154)<span >solar_power />
+settings_input_component
+[1] (990,307)<span >battery_charging_full />
+[2] (990,384)<span >grid_view />
+wb_sunny
+Harvesting Tomorrow
+The Luminous
+Arboretum
+of Energy.
+Harnessing the golden Kerala sunrise to power your home with sophisticated solar precision. Experience high-clarity energy for a modern ecosystem.
+Consult an Expert
+View Projects
+arrow_forward
+bolt
+98%
+Efficiency Rating
+[3] (956,923)<a class='fixed bottom-8 right-8 z-[70] w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center solar-glow hover:scale-110 active:scale-95 transition-all' href='https://wa.me/9198460XXXXX' />
+
+</current_dom>

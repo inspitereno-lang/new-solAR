@@ -1,0 +1,14 @@
+# Task: Sans Madathil Solar Development
+
+- [ ] Initial Project Setup
+    - [/] Create directory and save `index.html`
+    - [ ] Create `app.js` for interactivity
+- [ ] Implement Interactivity
+    - [ ] Add Shopping Cart drawer logic
+    - [ ] Add Form submission handling (mocked)
+    - [ ] Add scroll reveal animations
+- [ ] Review and Polish
+    - [ ] Check responsive design on various viewports
+    - [ ] Optimize images and asset loading
+- [ ] Final Presentation
+    - [ ] Create walkthrough with screenshots/recordings

@@ -1,0 +1,37 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Sans Madathil Solar
+[0] (440,45)<a class='text-emerald-900/70 dark:text-emerald-100/70 hover:text-emerald-900 transition-all duration-300' href='#products'>Products />
+[1] (501,45)<a class='text-emerald-900/70 dark:text-emerald-100/70 hover:text-emerald-900 transition-all duration-300' href='#services'>Services />
+[2] (557,45)<a class='text-emerald-900/70 dark:text-emerald-100/70 hover:text-emerald-900 transition-all duration-300' href='#why-us'>Why Us />
+shopping_cart
+Get Quote
+Your Selection
+Vyttila, Kochi Branch
+[3] (978,57)<button class='material-symbols-outlined text-on-surface-variant p-1 hover:bg-surface-container rounded-full' id='close-cart'>close />
+[4] (897,154)<div >Solar Panels />
+	[5] (821,154)<span >solar_power />
+settings_input_component
+Inverters
+[6] (897,307)<div >Battery Storage />
+	[7] (821,307)<span >battery_charging_full />
+[8] (897,384)<div >Accessories />
+	[9] (821,384)<span >grid_view />
+[10] (897,938)<button class='w-full bg-primary text-on-primary py-4 rounded-xl font-bold hover:bg-primary-container transition-colors'>Checkout Now />
+wb_sunny
+Harvesting Tomorrow
+The Luminous
+Arboretum
+of Energy.
+Harnessing the golden Kerala sunrise to power your home with sophisticated solar precision. Experience high-clarity energy for a modern ecosystem.
+[11] (155,816)<button class='px-8 py-4 bg-primary-fixed text-on-primary-fixed rounded-xl font-bold text-lg hover:shadow-[0_0_30px_rgba(176,240,214,0.3)] transition-all'>Consult an Expert />
+[12] (312,816)<button class='px-8 py-4 glass-card text-white rounded-xl font-bold text-lg hover:bg-white/20 transition-all flex items-center gap-2'>View Projects />
+	[13] (355,816)<span >arrow_forward />
+bolt
+98%
+Efficiency Rating
+[14] (956,923)<a class='fixed bottom-8 right-8 z-[70] w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center solar-glow hover:scale-110 active:scale-95 transition-all' href='https://wa.me/9198460XXXXX' />
+
+</current_dom>

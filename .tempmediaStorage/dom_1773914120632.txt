@@ -1,0 +1,25 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+Sans Madathil Solar
+[0] (440,45)<a class='text-emerald-900/70 dark:text-emerald-100/70 hover:text-emerald-900 transition-all duration-300' href='#products'>Products />
+[1] (501,45)<a class='text-emerald-900/70 dark:text-emerald-100/70 hover:text-emerald-900 transition-all duration-300' href='#services'>Services />
+[2] (557,45)<a class='text-emerald-900/70 dark:text-emerald-100/70 hover:text-emerald-900 transition-all duration-300' href='#why-us'>Why Us />
+[3] (806,45)<button class='material-symbols-outlined text-primary p-2 hover:bg-emerald-50/50 rounded-full transition-all' id='cart-btn'>shopping_cart />
+[4] (875,45)<button class='bg-primary text-on-primary px-6 py-2.5 rounded-xl font-semibold scale-95 active:scale-90 transition-transform'>Get Quote />
+wb_sunny
+Harvesting Tomorrow
+The Luminous
+Arboretum
+of Energy.
+Harnessing the golden Kerala sunrise to power your home with sophisticated solar precision. Experience high-clarity energy for a modern ecosystem.
+[5] (155,816)<button class='px-8 py-4 bg-primary-fixed text-on-primary-fixed rounded-xl font-bold text-lg hover:shadow-[0_0_30px_rgba(176,240,214,0.3)] transition-all'>Consult an Expert />
+[6] (312,816)<button class='px-8 py-4 glass-card text-white rounded-xl font-bold text-lg hover:bg-white/20 transition-all flex items-center gap-2'>View Projects />
+	[7] (355,816)<span >arrow_forward />
+bolt
+98%
+Efficiency Rating
+[8] (956,923)<a class='fixed bottom-8 right-8 z-[70] w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center solar-glow hover:scale-110 active:scale-95 transition-all' href='https://wa.me/9198460XXXXX' />
+
+</current_dom>
